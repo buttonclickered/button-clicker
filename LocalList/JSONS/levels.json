@@ -11,14 +11,14 @@
     "id": "136189328",
     "points": "1606",
     "verifier": "wsp",
-    "victors": []
+    "victors": ["noah"]
   },
   {
     "level": "KOCMOC UNLEASHED EAS",
     "id": "142820847",
     "points": "1097",
     "verifier": "wsp",
-    "victors": []
+    "victors": ["noah"]
   },
   {
     "level": "Jawbreaker",            
@@ -158,7 +158,7 @@
     "id": "toe2",
     "points": "202",
     "verifier": "wsp",
-    "victors": [] 
+    "victors": ["josh"] 
       },
           {
     "level": "Ratio Circles (30fps)",
@@ -225,21 +225,21 @@
        {      
     "level": "sUffer",
     "id": "145397043",
-    "points": "824",
+    "points": "800",
     "verifier": "wsp",
     "victors": [] 
       },
        {      
     "level": "B",
     "id": "34085027",
-    "points": "1023",
+    "points": "745",
     "verifier": "noah",
     "victors": ["wsp"] 
       },
          {      
     "level": "Anto Chall",
     "id": "145773850",
-    "points": "884",
+    "points": "302",
     "verifier": "wsp",
     "victors": [] 
       },
@@ -310,6 +310,13 @@
     "level": "Extinction",
     "id": "38427291",
     "points":  "790",
+    "verifier": "wsp",
+    "victors": [] 
+      },
+                  {      
+    "level": "Grief Chall",
+    "id": "151599563",
+    "points":  "3302",
     "verifier": "wsp",
     "victors": [] 
       }  
